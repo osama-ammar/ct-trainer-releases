@@ -19,6 +19,6 @@ If you have version 0.2.0, download `CT-Trainer-Update-x.exe` once and open it. 
 
 ## Terms
 
-This page holds the installation files, not the source code. The app is free to use for teaching.
+This page holds the installation files, not the source code.
 
 The patient images are real, anonymised, public scans, changed for teaching. Some of them may only be used and shared for **non-commercial** purposes, so do not sell this package. Every source and licence is listed in `READ ME FIRST.txt`, which the installer shows and puts in the app folder.
